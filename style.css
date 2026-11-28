@@ -400,76 +400,60 @@ body {
   transform: scale(1.05);
 }
 
-/* АДАПТИВ ДЛЯ ТЕЛЕФОНОВ */
+/* АДАПТИВ ДЛЯ ТЕЛЕФОНОВ (Компактная змейка) */
 @media (max-width: 768px) {
   .gallery {
-    padding: 30px 16px;
-    gap: 16px;
+    padding: 25px 0;
   }
 
-  /* На телефоне делаем змейку аккуратными крупными блоками со сдвигом */
   .group {
-    width: 88%;
-    gap: 12px;
+    width: 52%;
+    gap: 6px;
+    flex-direction: row;
   }
 
   .group.left {
     align-self: flex-start;
-    margin-left: 0;
+    margin-left: 4%;
   }
 
   .group.right {
     align-self: flex-end;
-    margin-right: 0;
-  }
-
-  .group .photo {
-    aspect-ratio: 3 / 4;
-    border-radius: 14px;
-    box-shadow: 0 10px 25px -8px rgba(150, 100, 90, 0.3), 0 0 0 4px rgba(255, 255, 255, 0.85);
-  }
-
-  /* На телефоне заменяем широкую десктопную кривую на аккуратный вертикальный пунктир по центру */
-  .connector {
-    height: 44px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-
-  .connector svg {
-    display: none;
-  }
-
-  .connector::after {
-    content: '';
-    width: 2px;
-    height: 100%;
-    border-left: 3px dashed var(--line-red);
-    opacity: 0.7;
-  }
-
-  .wish-section {
-    margin: 8px auto;
-  }
-
-  .wish-text {
-    font-size: 1.5rem;
-    padding: 12px 24px;
-    border-radius: 28px;
-  }
-}
-
-/* На совсем узких экранах (меньше 420px) ставим 2 фото друг под другом внутри группы, чтобы не были узкими полосками */
-@media (max-width: 420px) {
-  .group {
-    flex-direction: column;
-    width: 84%;
-    gap: 14px;
+    margin-right: 4%;
   }
 
   .group .photo {
     aspect-ratio: 4 / 5;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px -4px rgba(150, 100, 90, 0.3), 0 0 0 2px rgba(255, 255, 255, 0.85);
+  }
+
+  .connector {
+    height: 55px;
+  }
+
+  .connector svg {
+    display: block;
+  }
+
+  .connector::after {
+    display: none;
+  }
+
+  .wish-section {
+    margin: -8px 10px;
+  }
+
+  .wish-text {
+    font-size: 1.25rem;
+    padding: 8px 18px;
+    border-radius: 24px;
+    margin-bottom: -10px;
+  }
+
+  .wish-heart {
+    font-size: 1.3rem;
+    padding: 2px 6px;
   }
 }
 
